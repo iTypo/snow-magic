@@ -62,7 +62,7 @@ Built with native JavaScript and HTML5 Canvas, SnowMagic requires no external Ja
 
 ```bash
 
-composer require rs/snow-magic
+composer require itypo/snow-magic
 
 ```
 
@@ -174,7 +174,7 @@ Bug reports, feature suggestions and pull requests are welcome.
 - [Report an Issue](https://github.com/iTypo/snow-magic/issues)
 - [Releases](https://github.com/iTypo/snow-magic/releases)
 - [TYPO3 Extension Repository](https://extensions.typo3.org/extension/snow_magic)
-- [Packagist](https://packagist.org/packages/rs/snow-magic)
+- [Packagist](https://packagist.org/packages/itypo/snow-magic)
 
 ## License
 

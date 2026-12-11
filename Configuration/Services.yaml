@@ -4,8 +4,8 @@ services:
     autoconfigure: true
     public: false
 
-  RS\SnowMagic\:
+  ITypo\SnowMagic\:
     resource: '../Classes/*'
 
-  RS\SnowMagic\UserFunction\SnowMagic:
+  ITypo\SnowMagic\UserFunction\SnowMagic:
     public: true

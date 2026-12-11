@@ -10,7 +10,7 @@ SnowMagic
 	snow_magic
 
 :Package name:
-	rs/snow-magic
+	itypo/snow-magic
 
 :Version:
 	1.0.0

@@ -19,7 +19,7 @@ Install SnowMagic using Composer:
 
 .. code-block:: bash
 
-	composer require rs/snow-magic
+	composer require itypo/snow-magic
 
 TYPO3 Extension Repository
 ==========================

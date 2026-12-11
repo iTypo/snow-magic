@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace RS\SnowMagic\UserFunction;
+namespace ITypo\SnowMagic\UserFunction;
 
 /*
  * SnowMagic

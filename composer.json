@@ -1,5 +1,5 @@
 {
-    "name": "rs/snow-magic",
+    "name": "itypo/snow-magic",
     "type": "typo3-cms-extension",
     "description": "Elegant and customizable snowfall animations for TYPO3 websites.",
     "homepage": "https://www.spiersch.com",
@@ -33,7 +33,7 @@
     },
     "autoload": {
         "psr-4": {
-            "RS\\SnowMagic\\": "Classes/"
+            "ITypo\\SnowMagic\\": "Classes/"
         }
     },
     "extra": {

@@ -8,6 +8,6 @@
 page.footerData {
     17490 = USER
     17490 {
-        userFunc = RS\SnowMagic\UserFunction\SnowMagic->render
+        userFunc = ITypo\SnowMagic\UserFunction\SnowMagic->render
     }
 }

@@ -1,12 +1,28 @@
 # Changelog
 
 All notable changes to SnowMagic will be documented
-
 in this file.
 
 This project follows Semantic Versioning.
 
-## [1.0.0] - 2026-12-11
+## [1.0.1] - 2026-12-11
+
+### Changed
+
+- Changed the Composer package name to `itypo/snow-magic`.
+- Changed the PHP namespace to `ITypo\SnowMagic`.
+- Changed the site set identifier to `itypo/snow-magic`.
+- Updated all package references in the documentation.
+
+### Migration
+
+- Replace `rs/snow-magic` with `itypo/snow-magic` in Composer
+  and TYPO3 site configuration dependencies.
+- The extension key `snow_magic` remains unchanged.
+- All existing SnowMagic site settings remain unchanged.
+- No changes to the extension functionality.
+
+## [1.0.0] - Unreleased
 
 ### Added
 
@@ -16,10 +32,6 @@ This project follows Semantic Versioning.
 - Four configurable snowfall styles.
 - Native JavaScript and Canvas rendering.
 - Customizable snowflake color, size and opacity.
-- Three configurable snowflake shadow levels with automatic contrast color.
-- Enhanced crystal stroke widths and particle opacity for improved visibility.
-- Soft contrast halos for natural snow particles.
-- Pre-rendered contrast effects without additional shadow rendering per frame.
 - Configurable particle count, speed, wind and rotation.
 - Individual size ranges for different snowflake types.
 - Date and time-based scheduling.

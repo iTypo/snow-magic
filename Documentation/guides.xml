@@ -10,13 +10,13 @@
         project-repository="https://github.com/iTypo/snow-magic"
         project-issues="https://github.com/iTypo/snow-magic/issues"
         typo3-core-preferred="14.3"
-        interlink-shortcode="rs/snow-magic"
+        interlink-shortcode="itypo/snow-magic"
     />
 
     <project
         title="SnowMagic"
         version="1.0"
-        release="1.0.0"
+        release="1.0.1"
         copyright="since 2026 by Roland Spiersch"
     />
 
