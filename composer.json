@@ -1,0 +1,44 @@
+{
+    "name": "rs/snow-magic",
+    "type": "typo3-cms-extension",
+    "description": "Elegant and customizable snowfall animations for TYPO3 websites.",
+    "homepage": "https://www.spiersch.com",
+    "support": {
+        "issues": "https://github.com/iTypo/snow-magic/issues",
+        "source": "https://github.com/iTypo/snow-magic"
+    },
+    "license": "GPL-2.0-or-later",
+    "keywords": [
+        "typo3",
+        "typo3-extension",
+        "snow",
+        "snowfall",
+        "snowflakes",
+        "christmas",
+        "winter",
+        "animation",
+        "canvas",
+        "seasonal"
+    ],
+    "authors": [
+        {
+            "name": "Roland Spiersch",
+            "homepage": "https://www.spiersch.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "typo3/cms-core": "^14.3",
+        "typo3/cms-frontend": "^14.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "RS\\SnowMagic\\": "Classes/"
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "snow_magic"
+        }
+    }
+}

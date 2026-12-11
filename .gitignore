@@ -1,0 +1,11 @@
+/vendor/
+/node_modules/
+/composer.lock
+/.idea/
+/.vscode/
+/.Build/
+/Documentation-GENERATED/
+/Documentation-GENERATED-temp/
+
+.DS_Store
+Thumbs.db

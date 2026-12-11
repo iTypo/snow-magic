@@ -1,0 +1,23 @@
+<guides xmlns="https://www.phpdoc.org/guides"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="https://www.phpdoc.org/guides ../vendor/phpdocumentor/guides-cli/resources/schema/guides.xsd"
+        links-are-relative="true"
+        default-code-language="yaml">
+
+    <extension
+        class="\T3Docs\Typo3DocsTheme\DependencyInjection\Typo3DocsThemeExtension"
+        project-home="https://github.com/iTypo/snow-magic"
+        project-repository="https://github.com/iTypo/snow-magic"
+        project-issues="https://github.com/iTypo/snow-magic/issues"
+        typo3-core-preferred="14.3"
+        interlink-shortcode="rs/snow-magic"
+    />
+
+    <project
+        title="SnowMagic"
+        version="1.0"
+        release="1.0.0"
+        copyright="since 2026 by Roland Spiersch"
+    />
+
+</guides>

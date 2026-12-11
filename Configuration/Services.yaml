@@ -1,0 +1,11 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  RS\SnowMagic\:
+    resource: '../Classes/*'
+
+  RS\SnowMagic\UserFunction\SnowMagic:
+    public: true

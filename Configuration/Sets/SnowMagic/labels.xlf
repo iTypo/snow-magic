@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en">
+    <file id="snow_magic">
+
+        <unit id="categories.snowMagic">
+            <segment>
+                <source>SnowMagic</source>
+            </segment>
+        </unit>
+        <unit id="categories.snowMagic.general">
+            <segment>
+                <source>General</source>
+            </segment>
+        </unit>
+        <unit id="categories.snowMagic.schedule">
+            <segment>
+                <source>Schedule</source>
+            </segment>
+        </unit>
+        <unit id="categories.snowMagic.appearance">
+            <segment>
+                <source>Appearance</source>
+            </segment>
+        </unit>
+        <unit id="categories.snowMagic.animation">
+            <segment>
+                <source>Animation</source>
+            </segment>
+        </unit>
+        <unit id="categories.snowMagic.mobile">
+            <segment>
+                <source>Mobile devices</source>
+            </segment>
+        </unit>
+        <unit id="categories.snowMagic.advanced">
+            <segment>
+                <source>Advanced</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.enabled">
+            <segment>
+                <source>Enable snowfall</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.homepageOnly">
+            <segment>
+                <source>Show on homepage only</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.schedule.enabled">
+            <segment>
+                <source>Enable scheduling</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.schedule.start">
+            <segment>
+                <source>Start date and time (YYYY-MM-DD HH:MM)</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.schedule.end">
+            <segment>
+                <source>End date and time (YYYY-MM-DD HH:MM)</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.schedule.repeatYearly">
+            <segment>
+                <source>Repeat every year</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.schedule.timezone">
+            <segment>
+                <source>Timezone</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.appearance.style">
+            <segment>
+                <source>Snowflake style</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.appearance.color">
+            <segment>
+                <source>Snowflake color</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.appearance.minSize">
+            <segment>
+                <source>Minimum snowflake size (px)</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.appearance.maxSize">
+            <segment>
+                <source>Maximum snowflake size (px)</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.appearance.opacity">
+            <segment>
+                <source>Maximum opacity (%)</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.animation.count">
+            <segment>
+                <source>Number of snowflakes</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.animation.speed">
+            <segment>
+                <source>Fall speed</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.animation.wind">
+            <segment>
+                <source>Wind strength</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.animation.rotation">
+            <segment>
+                <source>Enable rotation</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.mobile.enabled">
+            <segment>
+                <source>Enable on mobile devices</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.mobile.count">
+            <segment>
+                <source>Number of snowflakes on mobile devices</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.advanced.zIndex">
+            <segment>
+                <source>Z-index</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.advanced.respectReducedMotion">
+            <segment>
+                <source>Respect reduced motion preference</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.appearance.style.enum.crystal">
+            <segment>
+                <source>Crystal</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.appearance.style.enum.natural">
+            <segment>
+                <source>Natural</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.appearance.style.enum.decorative">
+            <segment>
+                <source>Decorative</source>
+            </segment>
+        </unit>
+        <unit id="settings.snowMagic.appearance.style.enum.mixed">
+            <segment>
+                <source>Mixed</source>
+            </segment>
+        </unit>
+
+    </file>
+</xliff>

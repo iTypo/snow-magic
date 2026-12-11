@@ -1,0 +1,33 @@
+/**
+ * SnowMagic
+ *
+ * Copyright (C) Roland Spiersch
+ * https://www.spiersch.com
+ *
+ * SPDX-License-Identifier: GPL-2.0-or-later
+ */
+
+.snow-magic-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    pointer-events: none;
+    user-select: none;
+    touch-action: none;
+    background: transparent;
+    overflow: hidden;
+    filter: drop-shadow(0 0 0.6px rgba(0, 0, 0, 0.18));
+}
+
+.snow-magic-canvas[hidden] {
+    display: none !important;
+}
+
+@media print {
+    .snow-magic-canvas {
+        display: none !important;
+    }
+}

@@ -1,0 +1,13 @@
+# SnowMagic
+#
+# Copyright (C) Roland Spiersch
+# https://www.spiersch.com
+#
+# SPDX-License-Identifier: GPL-2.0-or-later
+
+page.footerData {
+    17490 = USER
+    17490 {
+        userFunc = RS\SnowMagic\UserFunction\SnowMagic->render
+    }
+}
