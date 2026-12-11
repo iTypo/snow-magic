@@ -1,0 +1,29 @@
+name: Documentation
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  documentation:
+    name: Render TYPO3 documentation
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+
+      - name: Validate documentation
+        run: |
+          mkdir -p Documentation-GENERATED-temp
+
+          docker run --rm --pull always \
+            -v "$(pwd):/project" \
+            ghcr.io/typo3-documentation/render-guides:latest \
+            --config=Documentation \
+            --no-progress \
+            --minimal-test
