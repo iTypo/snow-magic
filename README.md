@@ -1,3 +1,5 @@
+![SnowMagic winter banner](Documentation/Images/snowmagic-banner.webp)
+
 # SnowMagic for TYPO3
 
 Elegant and customizable snowfall animations for TYPO3 websites.
@@ -15,6 +17,12 @@ Elegant and customizable snowfall animations for TYPO3 websites.
 SnowMagic brings beautiful winter animations to TYPO3 websites. It combines handcrafted snowflake designs with natural snow particles to create an elegant and customizable snowfall effect.
 
 Built with native JavaScript and HTML5 Canvas, SnowMagic requires no external JavaScript libraries, build tools or third-party services.
+
+## Frontend preview
+
+![Snowfall with subtle shadows in the Camino theme](Documentation/Images/snowmagic-frontend.webp)
+
+*Mixed snowfall with subtle shadows.*
 
 ## Features
 
@@ -73,6 +81,10 @@ Install the extension `snow_magic` using the TYPO3 Extension Manager.
 
 No additional content elements, plugins or scheduler tasks are required.
 
+![SnowMagic appearance settings](Documentation/Images/snowmagic-site-settings.webp)
+
+*Example appearance settings, not the defaults.*
+
 ## Default configuration
 
 | Setting | Default |
@@ -80,6 +92,8 @@ No additional content elements, plugins or scheduler tasks are required.
 | Enabled | No |
 | Homepage only | No |
 | Scheduling enabled | No |
+| Start date and time | Empty |
+| End date and time | Empty |
 | Annual recurrence | No |
 | Time zone | Europe/Berlin |
 | Snowfall style | Mixed |
@@ -101,6 +115,10 @@ No additional content elements, plugins or scheduler tasks are required.
 
 Choose between `none`, `subtle` (default) and `strong` in the Appearance settings. Light snowflakes receive a dark contrast outline, while dark snowflakes receive a light outline. Natural snow particles use a soft contrast halo.
 
+![Snowfall with strong shadows](Documentation/Images/snowmagic-strong-shadow.webp)
+
+*Strong shadows improve contrast on light backgrounds.*
+
 ## Scheduling
 
 SnowMagic can automatically activate and deactivate snowfall within a configurable date and time range.
@@ -115,6 +133,14 @@ For example:
 The animation will automatically return during the same period every year.
 
 Scheduling is evaluated in the browser and does not require TYPO3 scheduler tasks or scheduled cache clearing.
+
+![Annual scheduling settings](Documentation/Images/snowmagic-scheduling.webp)
+
+*Example annual schedule ending at 00:00 on January 6.*
+
+## Mobile preview
+
+<img src="Documentation/Images/snowmagic-mobile.webp" alt="SnowMagic on a mobile viewport" width="360">
 
 ## Performance
 

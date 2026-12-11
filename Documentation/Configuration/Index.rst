@@ -13,6 +13,12 @@ No additional TypoScript configuration is required when
 
 using the SnowMagic site set.
 
+.. figure:: /Images/snowmagic-frontend.webp
+   :alt: Mixed snowfall with subtle shadows in the Camino theme.
+   :width: 100%
+
+   Mixed snowfall with subtle shadows in the Camino theme.
+
 General settings
 ================
 
@@ -96,6 +102,12 @@ independently of the TYPO3 page cache.
         * Europe/London
         * America/New_York
         * Asia/Tokyo
+
+.. figure:: /Images/snowmagic-scheduling.webp
+   :alt: Example annual schedule ending at 00:00 on January 6.
+   :width: 100%
+
+   Example annual schedule ending at 00:00 on January 6.
 
 Appearance
 ==========
@@ -199,6 +211,18 @@ Appearance
 
         to create a natural depth effect.
 
+.. figure:: /Images/snowmagic-site-settings.webp
+   :alt: Example appearance settings with strong shadows.
+   :width: 100%
+
+   Example appearance settings with strong shadows.
+
+.. figure:: /Images/snowmagic-strong-shadow.webp
+   :alt: Mixed snowfall with strong shadows.
+   :width: 100%
+
+   Mixed snowfall with strong shadows.
+
 Animation
 =========
 
@@ -264,6 +288,12 @@ A viewport width below 768 pixels is considered mobile.
         Reducing the number of snowflakes can improve
 
         performance on less powerful devices.
+
+.. figure:: /Images/snowmagic-mobile.webp
+   :alt: Snowfall on a mobile viewport.
+   :width: 360px
+
+   Snowfall on a mobile viewport.
 
 Advanced settings
 =================
