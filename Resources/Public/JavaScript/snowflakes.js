@@ -113,13 +113,27 @@ const designs = [
     }
 ];
 
+function getShadowSettings(shadow, color) {
+    const red = parseInt(color.substring(1, 3), 16);
+    const green = parseInt(color.substring(3, 5), 16);
+    const blue = parseInt(color.substring(5, 7), 16);
+    const luminance = red * 0.299 + green * 0.587 + blue * 0.114;
+    const rgb = luminance > 128 ? '25, 40, 60' : '255, 255, 255';
+    const presets = {
+        none: { width: 0, opacity: 0 },
+        subtle: { width: 2.5, opacity: 0.45 },
+        strong: { width: 4.5, opacity: 0.75 }
+    };
+    return { rgb, ...(presets[shadow] || presets.subtle) };
+}
+
 /**
  * Creates a reusable canvas containing a snowflake.
  *
  * Uses native Path2D rendering instead of SVG data URLs
  * to avoid additional Content Security Policy requirements.
  */
-function createCrystal(design, color) {
+function createCrystal(design, color, shadow) {
     const canvas = document.createElement('canvas');
 
     canvas.width = 128;
@@ -137,23 +151,29 @@ function createCrystal(design, color) {
     context.translate(64, 64);
     context.scale(scale, scale);
 
-    context.strokeStyle = color;
-    context.lineWidth = design.strokeWidth;
+    const contrast = getShadowSettings(shadow, color);
+    const strokeWidth = design.strokeWidth * 1.65;
     context.lineCap = 'round';
     context.lineJoin = 'round';
 
-    // Draw six symmetrical arms.
-    for (let index = 0; index < 6; index++) {
-        context.save();
+    const drawArms = () => {
+        for (let index = 0; index < 6; index++) {
+            context.save();
+            context.rotate(index * Math.PI / 3);
+            context.stroke(path);
+            context.restore();
+        }
+    };
 
-        context.rotate(
-            index * Math.PI / 3
-        );
-
-        context.stroke(path);
-
-        context.restore();
+    if (contrast.width > 0) {
+        context.strokeStyle = `rgba(${contrast.rgb}, ${contrast.opacity})`;
+        context.lineWidth = strokeWidth + contrast.width;
+        drawArms();
     }
+
+    context.strokeStyle = color;
+    context.lineWidth = strokeWidth;
+    drawArms();
 
     return canvas;
 }
@@ -161,7 +181,7 @@ function createCrystal(design, color) {
 /**
  * Creates a soft, natural snow particle.
  */
-function createNaturalParticle(color, softness = 0.6) {
+function createNaturalParticle(color, softness = 0.6, shadow = 'subtle') {
     const canvas = document.createElement('canvas');
 
     canvas.width = 64;
@@ -177,9 +197,21 @@ function createNaturalParticle(color, softness = 0.6) {
     const green = parseInt(color.substring(3, 5), 16);
     const blue = parseInt(color.substring(5, 7), 16);
 
+    const contrast = getShadowSettings(shadow, color);
+    if (contrast.width > 0) {
+        const shadowGradient = context.createRadialGradient(32, 32, 0, 32, 32, 31);
+        shadowGradient.addColorStop(0, `rgba(${contrast.rgb}, ${contrast.opacity})`);
+        shadowGradient.addColorStop(0.65, `rgba(${contrast.rgb}, ${contrast.opacity})`);
+        shadowGradient.addColorStop(1, `rgba(${contrast.rgb}, 0)`);
+        context.fillStyle = shadowGradient;
+        context.beginPath();
+        context.arc(32, 32, 31, 0, Math.PI * 2);
+        context.fill();
+    }
+
     const gradient = context.createRadialGradient(
         32, 32, 0,
-        32, 32, 28
+        32, 32, 27
     );
 
     gradient.addColorStop(
@@ -188,13 +220,13 @@ function createNaturalParticle(color, softness = 0.6) {
     );
 
     gradient.addColorStop(
-        softness * 0.5,
-        `rgba(${red}, ${green}, ${blue}, 0.9)`
+        0.25 + softness * 0.25,
+        `rgba(${red}, ${green}, ${blue}, 0.95)`
     );
 
     gradient.addColorStop(
         0.75,
-        `rgba(${red}, ${green}, ${blue}, 0.3)`
+        `rgba(${red}, ${green}, ${blue}, 0.5)`
     );
 
     gradient.addColorStop(
@@ -205,7 +237,7 @@ function createNaturalParticle(color, softness = 0.6) {
     context.fillStyle = gradient;
 
     context.beginPath();
-    context.arc(32, 32, 28, 0, Math.PI * 2);
+    context.arc(32, 32, 27, 0, Math.PI * 2);
     context.fill();
 
     return canvas;
@@ -216,7 +248,8 @@ function createNaturalParticle(color, softness = 0.6) {
  */
 export async function createSnowflakeLibrary(
     style = 'mixed',
-    color = '#ffffff'
+    color = '#ffffff',
+    shadow = 'subtle'
 ) {
     // Restrict colors to valid hexadecimal values.
     if (!/^#[0-9a-f]{6}$/i.test(color)) {
@@ -234,6 +267,10 @@ export async function createSnowflakeLibrary(
         style = 'mixed';
     }
 
+    if (!['none', 'subtle', 'strong'].includes(shadow)) {
+        shadow = 'subtle';
+    }
+
     const library = [];
 
     if (style !== 'natural') {
@@ -245,7 +282,7 @@ export async function createSnowflakeLibrary(
             library.push({
                 name: design.name,
                 style: design.style,
-                image: createCrystal(design, color)
+                image: createCrystal(design, color, shadow)
             });
         });
     }
@@ -255,7 +292,7 @@ export async function createSnowflakeLibrary(
             library.push({
                 name: `natural-${index + 1}`,
                 style: 'natural',
-                image: createNaturalParticle(color, softness)
+                image: createNaturalParticle(color, softness, shadow)
             });
         });
     }

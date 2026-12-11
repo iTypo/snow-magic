@@ -5,7 +5,9 @@ Elegant and customizable snowfall animations for TYPO3 websites.
 ![SnowMagic](Resources/Public/Icons/Extension.svg)
 
 ![TYPO3](https://img.shields.io/badge/TYPO3-14.3-orange)
+
 ![License](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)
+
 ![Dependencies](https://img.shields.io/badge/external%20dependencies-none-brightgreen)
 
 ## About
@@ -24,6 +26,8 @@ Built with native JavaScript and HTML5 Canvas, SnowMagic requires no external Ja
   - Decorative
   - Mixed
 - Customizable snowflake color, size and opacity
+- Three selectable snowflake shadow levels with automatic contrast color
+- Enhanced visibility on light and dark backgrounds
 - Configurable particle count, falling speed, wind and rotation
 - Date and time-based scheduling
 - Optional annual recurrence
@@ -49,7 +53,9 @@ Built with native JavaScript and HTML5 Canvas, SnowMagic requires no external Ja
 ### Composer
 
 ```bash
+
 composer require rs/snow-magic
+
 ```
 
 ### TYPO3 Extension Repository
@@ -78,6 +84,7 @@ No additional content elements, plugins or scheduler tasks are required.
 | Time zone | Europe/Berlin |
 | Snowfall style | Mixed |
 | Snowflake color | #ffffff |
+| Snowflake shadow | Subtle |
 | Minimum size | 2 px |
 | Maximum size | 12 px |
 | Opacity | 90% |
@@ -89,6 +96,10 @@ No additional content elements, plugins or scheduler tasks are required.
 | Mobile particle count | 30 |
 | Z-index | 9999 |
 | Respect reduced motion | Yes |
+
+## Snowflake shadows
+
+Choose between `none`, `subtle` (default) and `strong` in the Appearance settings. Light snowflakes receive a dark contrast outline, while dark snowflakes receive a light outline. Natural snow particles use a soft contrast halo.
 
 ## Scheduling
 
@@ -109,7 +120,7 @@ Scheduling is evaluated in the browser and does not require TYPO3 scheduler task
 
 SnowMagic is designed to minimize its impact on website performance.
 
-Snowflake graphics are generated once during initialization and reused throughout the animation. The animation uses `requestAnimationFrame()` and automatically pauses when the browser tab becomes inactive.
+Snowflake graphics, including their contrast outlines and halos, are generated once during initialization and reused throughout the animation. No additional shadow rendering is required per animation frame. The animation uses `requestAnimationFrame()` and automatically pauses when the browser tab becomes inactive.
 
 Mobile devices can use a reduced particle count or disable the animation entirely.
 

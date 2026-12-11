@@ -7,11 +7,12 @@
  * SPDX-License-Identifier: GPL-2.0-or-later
  */
 
-import { createSnowflakeLibrary } from './snowflakes.js?v=486b43475e95be25';
+import { createSnowflakeLibrary } from './snowflakes.js?v=a7b23c319e63581a';
 
 const defaults = {
     style: 'mixed',
     color: '#ffffff',
+    shadow: 'subtle',
     minSize: 2,
     maxSize: 12,
     opacity: 90,
@@ -294,8 +295,8 @@ export class Snowfall {
 
         const opacity =
             (this.options.opacity / 100) *
-            random(0.4, 1) *
-            (0.5 + depth * 0.5);
+            random(0.75, 1) *
+            (0.8 + depth * 0.2);
 
         return {
             design,
@@ -551,7 +552,8 @@ export class Snowfall {
         try {
             const library = await createSnowflakeLibrary(
                 this.options.style,
-                this.options.color
+                this.options.color,
+                this.options.shadow
             );
 
             if (generation !== this.generation) {

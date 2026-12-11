@@ -7,7 +7,7 @@
  * SPDX-License-Identifier: GPL-2.0-or-later
  */
 
-import { Snowfall } from './snowfall.js?v=91e3a6f67089d310';
+import { Snowfall } from './snowfall.js?v=a104338589f9b988';
 import { isScheduleActive } from './schedule.js?v=0a36f0d96a54055e';
 
 class SnowMagic {

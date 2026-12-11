@@ -101,6 +101,10 @@ final class SnowMagic
                     'snowMagic.appearance.color',
                     '#ffffff'
                 ),
+                'shadow' => (string)$settings->get(
+                    'snowMagic.appearance.shadow',
+                    'subtle'
+                ),
                 'minSize' => (int)$settings->get(
                     'snowMagic.appearance.minSize',
                     2

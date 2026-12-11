@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="de">
     <file id="snow_magic">
-
         <unit id="categories.snowMagic">
             <segment state="final">
                 <source>SnowMagic</source>
@@ -186,6 +185,34 @@
             <segment state="final">
                 <source>Mixed</source>
                 <target>Gemischte Schneeflocken</target>
+            </segment>
+        </unit>
+
+        <unit id="settings.snowMagic.appearance.shadow">
+            <segment state="final">
+                <source>Snowflake shadow</source>
+                <target>Schneeflockenschatten</target>
+            </segment>
+        </unit>
+
+        <unit id="settings.snowMagic.appearance.shadow.enum.none">
+            <segment state="final">
+                <source>None</source>
+                <target>Kein Schatten</target>
+            </segment>
+        </unit>
+
+        <unit id="settings.snowMagic.appearance.shadow.enum.subtle">
+            <segment state="final">
+                <source>Subtle</source>
+                <target>Dezenter Schatten</target>
+            </segment>
+        </unit>
+
+        <unit id="settings.snowMagic.appearance.shadow.enum.strong">
+            <segment state="final">
+                <source>Strong</source>
+                <target>Starker Schatten</target>
             </segment>
         </unit>
     </file>

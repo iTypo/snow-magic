@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en">
     <file id="snow_magic">
-
         <unit id="categories.snowMagic">
             <segment>
                 <source>SnowMagic</source>
@@ -158,5 +157,28 @@
             </segment>
         </unit>
 
+        <unit id="settings.snowMagic.appearance.shadow">
+            <segment>
+                <source>Snowflake shadow</source>
+            </segment>
+        </unit>
+
+        <unit id="settings.snowMagic.appearance.shadow.enum.none">
+            <segment>
+                <source>None</source>
+            </segment>
+        </unit>
+
+        <unit id="settings.snowMagic.appearance.shadow.enum.subtle">
+            <segment>
+                <source>Subtle</source>
+            </segment>
+        </unit>
+
+        <unit id="settings.snowMagic.appearance.shadow.enum.strong">
+            <segment>
+                <source>Strong</source>
+            </segment>
+        </unit>
     </file>
 </xliff>

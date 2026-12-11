@@ -1,60 +1,46 @@
 categories:
   snowMagic:
-
   snowMagic.general:
     parent: snowMagic
-
   snowMagic.schedule:
     parent: snowMagic
-
   snowMagic.appearance:
     parent: snowMagic
-
   snowMagic.animation:
     parent: snowMagic
-
   snowMagic.mobile:
     parent: snowMagic
-
   snowMagic.advanced:
     parent: snowMagic
-
 settings:
   snowMagic.enabled:
     category: snowMagic.general
     type: bool
     default: false
-
   snowMagic.homepageOnly:
     category: snowMagic.general
     type: bool
     default: false
-
   snowMagic.schedule.enabled:
     category: snowMagic.schedule
     type: bool
     default: false
-
   snowMagic.schedule.start:
     category: snowMagic.schedule
     type: string
     default: ''
-
   snowMagic.schedule.end:
     category: snowMagic.schedule
     type: string
     default: ''
-
   snowMagic.schedule.repeatYearly:
     category: snowMagic.schedule
     type: bool
     default: false
-
   snowMagic.schedule.timezone:
     category: snowMagic.schedule
     type: string
     default: 'Europe/Berlin'
-
   snowMagic.appearance.style:
     category: snowMagic.appearance
     type: string
@@ -64,62 +50,60 @@ settings:
       - decorative
       - mixed
     default: mixed
-
   snowMagic.appearance.color:
     category: snowMagic.appearance
     type: color
     default: '#ffffff'
 
+  snowMagic.appearance.shadow:
+    category: snowMagic.appearance
+    type: string
+    enum:
+      - none
+      - subtle
+      - strong
+    default: subtle
+
   snowMagic.appearance.minSize:
     category: snowMagic.appearance
     type: int
     default: 2
-
   snowMagic.appearance.maxSize:
     category: snowMagic.appearance
     type: int
     default: 12
-
   snowMagic.appearance.opacity:
     category: snowMagic.appearance
     type: int
     default: 90
-
   snowMagic.animation.count:
     category: snowMagic.animation
     type: int
     default: 100
-
   snowMagic.animation.speed:
     category: snowMagic.animation
     type: int
     default: 2
-
   snowMagic.animation.wind:
     category: snowMagic.animation
     type: int
     default: 2
-
   snowMagic.animation.rotation:
     category: snowMagic.animation
     type: bool
     default: true
-
   snowMagic.mobile.enabled:
     category: snowMagic.mobile
     type: bool
     default: true
-
   snowMagic.mobile.count:
     category: snowMagic.mobile
     type: int
     default: 30
-
   snowMagic.advanced.zIndex:
     category: snowMagic.advanced
     type: int
     default: 9999
-
   snowMagic.advanced.respectReducedMotion:
     category: snowMagic.advanced
     type: bool
