@@ -5,6 +5,13 @@ in this file.
 
 This project follows Semantic Versioning.
 
+## [1.0.2] - 2026-12-11
+
+### Changed
+
+- Improved extension description for the TYPO3 Extension Repository.
+- Updated company information to internetagentur spiersch.com.
+
 ## [1.0.1] - 2026-12-11
 
 ### Changed
