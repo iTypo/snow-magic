@@ -6,7 +6,7 @@ in this file.
 
 This project follows Semantic Versioning.
 
-## [1.0.0] - Unreleased
+## [1.0.0] - 2026-12-11
 
 ### Added
 
